@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [0.15.0] - 2026-12-22
 - `[shop_list]` accepts `items="5"` to show only the first 5 items, and `format="comma"` to show them as one comma-separated line instead of a paragraph each.
 
 ## [0.14.1] - 2026-11-21
