@@ -24,6 +24,17 @@ A WordPress plugin that generates and manages randomised item displays with week
 3. Go to Settings > Permalinks and save to flush rewrite rules (required for RSS feed URLs to resolve).
 4. Configure settings under the plugin's admin menu.
 
+## Shortcodes
+
+| Shortcode | Displays |
+|-----------|----------|
+| `[shop_list]` | The current shopping list, one paragraph per item |
+| `[shop_list items="5"]` | The first 5 items of the list |
+| `[shop_list format="comma"]` | The list as comma-separated text with no wrapping element, so it can sit inside a sentence |
+| `[noshop_list]` | The Not Needed items, one paragraph per item |
+
+`items` and `format` can be combined. If `items` is missing or not a positive number, the whole list is shown.
+
 ## RSS Feeds
 
 | URL | Updates |
