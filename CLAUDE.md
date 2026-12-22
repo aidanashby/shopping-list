@@ -3,7 +3,7 @@
 WordPress plugin for North Bristol & South Glos Foodbank's weekly shopping list.
 
 ## Email platform
-- The foodbank uses **Mailchimp** RSS campaigns to send the list. It no longer uses MailerLite.
+- The foodbank uses **Mailchimp** RSS campaigns to send the list.
 - Mailchimp reads the plugin's RSS feeds: `/shopping-list-feed.rss` and the day feeds `/shopping-list-feed-<day>.rss`.
 
 ## Schedule (site timezone, set in Settings → General)
