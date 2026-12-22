@@ -98,6 +98,7 @@ if (!empty($current_selection)) {
             <div class="shopping-list-section half-width">
                 <h2><span class="dashicons dashicons-star-filled"></span> Always Include Items</h2>
                 <p>These items will always appear first in your shopping list, displayed via <code>[shop_list]</code>:</p>
+                <p class="description">Add <code>items="5"</code> to show only the first 5, and <code>format="comma"</code> to show them on one line, separated by commas.</p>
                 <table class="form-table list-rows" data-min-rows="3">
                     <?php foreach ( $always_include as $i => $value ): ?>
                         <tr class="list-row">

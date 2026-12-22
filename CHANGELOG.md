@@ -1,5 +1,8 @@
 # Changelog
 
+## [Unreleased]
+- `[shop_list]` accepts `items="5"` to show only the first 5 items, and `format="comma"` to show them as one comma-separated line instead of a paragraph each.
+
 ## [0.14.1] - 2026-11-21
 - The Social Media Posts panel now has a pair post for every two items in the list. It stopped at four pairs, so with a List Size above 8 the items after the eighth had no pair post.
 

@@ -14,10 +14,20 @@ class Shopping_List_Frontend {
     }
 
     public function display_shopping_list($atts) {
+        $atts = shortcode_atts( array( 'items' => 0, 'format' => 'paragraphs' ), $atts, 'shop_list' );
         $current_selection = Shopping_List_Database::get_current_selection();
-        
+
         if (empty($current_selection)) {
             return '<p>No shopping list items available.</p>';
+        }
+
+        if ( (int) $atts['items'] > 0 ) {
+            $current_selection = array_slice( $current_selection, 0, (int) $atts['items'] );
+        }
+
+        // No wrapper, so the comma list can sit inside a sentence.
+        if ( 'comma' === $atts['format'] ) {
+            return esc_html( implode( ', ', $current_selection ) );
         }
 
         $output = '<div class="shopping-list">';
